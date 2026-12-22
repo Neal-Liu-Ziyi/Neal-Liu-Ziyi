@@ -15,7 +15,7 @@ Research and publications in statistical machine learning, multi-agent scientifi
 - <a href="https://github.com/Neal-Liu-Ziyi/ChemMind"><img src="assets/icons/chemmind.svg" width="20" height="20" align="absmiddle" alt="ChemMind" title="ChemMind" /></a>&nbsp; **[ChemMind](https://github.com/Neal-Liu-Ziyi/ChemMind)** — Multi-agent AI platform for chemical reaction discovery, integrating literature precedent retrieval, persistent project memory, substrate prioritization, experimental design, and Bayesian reaction optimization.
   - **[ChemMind: Multi-Agent Research Orchestration with Persistent Memory for Chemical Reaction Discovery](https://github.com/Neal-Liu-Ziyi/ChemMind)** — Research manuscript (co-first author, 2026).
 - <a href="https://github.com/Neal-Liu-Ziyi/Concept_Drift_Handling"><img src="assets/icons/drift.svg" width="20" height="20" align="absmiddle" alt="Concept_Drift_Handling" title="Concept_Drift_Handling" /></a>&nbsp; **[Concept_Drift_Handling](https://github.com/Neal-Liu-Ziyi/Concept_Drift_Handling)** — Continuous adaptive weighting frameworks (*Error Contribution Weighting* and *Gradient Descent Weighting*) for sudden, gradual, and incremental concept drift in global time-series forecasting.
-  - **[Handling Concept Drift in Global Time Series Forecasting](https://arxiv.org/abs/2304.01512)** — Research preprint (`arXiv:2304.01512`).
+  - **[Handling Concept Drift in Global Time Series Forecasting](https://link.springer.com/chapter/10.1007/978-3-031-35879-1_7)** — Published in *Forecasting with Artificial Intelligence: Theory and Applications*, pp. 163–189 (Springer Nature, 2023).
 
 ## Tools
 
